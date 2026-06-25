@@ -1,0 +1,3 @@
+B001|P101|F101|A1|Today|Confirmed|250000.0
+B002|P101|F101|A2|Today|Cancelled|250000.0
+B003|P102|F103|A1|Today|Confirmed|120000.0
